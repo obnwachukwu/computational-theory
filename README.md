@@ -24,5 +24,5 @@ Open `problems.ipynb` in [VS Code](https://code.visualstudio.com/docs/datascienc
 
 ## Tools and references
 - [NumPy](https://numpy.org/doc/stable/): used for fixed-width 32-bit unsigned integers (`numpy.uint32`)
-- [FIPS 180-4 Secure Hash Standard](https://nvlpubs.nist.gov/nistpubs/fips/nist.fips.180-4.pdf): the specification for SHA-256 that the problems are based on
+- [FIPS 180-4 Secure Hash Standard](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf): the specification for SHA-256 that the problems are based on
 - [GitHub Issues](https://docs.github.com/en/issues): used to track progress on each problem
