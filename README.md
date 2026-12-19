@@ -55,6 +55,12 @@ See the Python documentation for [`venv`](https://docs.python.org/3/library/venv
 ## Usage
 Open `problems.ipynb` in [VS Code](https://code.visualstudio.com/docs/datascience/jupyter-notebooks) or [JupyterLab](https://jupyterlab.readthedocs.io/), select the `.venv` kernel, and click Run All.
 
+Or open it from the terminal, with the environment activated:
+
+```bash
+jupyter lab problems.ipynb
+```
+
 ## Tools and references
 - [NumPy](https://numpy.org/doc/stable/): used for fixed-width 32-bit unsigned integers (`numpy.uint32`)
 - [FIPS 180-4 Secure Hash Standard](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf): the specification for SHA-256 that the problems are based on
